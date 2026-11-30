@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'Shami-Classroom-Final-Android.zip'
+      - 'Shami-Classroom-Export-Fix-Project.zip'
       - '.github/workflows/build-from-zip.yml'
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -q Shami-Classroom-Final-Android.zip -d project
+          unzip -q Shami-Classroom-Export-Fix-Project.zip -d project
           test -f project/settings.gradle
           test -f project/app/build.gradle
 
